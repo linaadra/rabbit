@@ -36,6 +36,7 @@ def main():
             "pygbag",
             "--build",
             "--archive",
+            "--no_opt",
             "--disable-sound-format-error",
             "--title",
             "Fox vs Rabbits",
